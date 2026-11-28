@@ -46,14 +46,12 @@
       "especial": true,
       "livestock": {
         "bovino": {
-          "precio": 38.65,
+          "precio": 75.0,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
-          "fuente": "SNIIM Real Data",
-          "rastros": [
-            "Jal. : R.M. Guadalajara"
-          ]
+          "fuente": "Base SNIIM",
+          "rastros": []
         },
         "porcino": {
           "precio": 37.5,
@@ -81,17 +79,12 @@
       "estados": "Veracruz, Chiapas, Yucatán, Oaxaca",
       "livestock": {
         "bovino": {
-          "precio": 38.44,
+          "precio": 72.0,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
-          "fuente": "SNIIM Real Data",
-          "rastros": [
-            "Yuc. : Aric Planta TIF 170",
-            "Ver. : Rastro Municipal de Xalapa",
-            "Chis. : TIF 78 Frigorífico del Sureste",
-            "Oax. : Rastro Reforma Agraria"
-          ]
+          "fuente": "Base SNIIM",
+          "rastros": []
         },
         "porcino": {
           "precio": 36.0,
@@ -136,13 +129,13 @@
       "nombre": "Alfalfa"
     }
   },
-  "timestamp": "2026-11-28T15:02:40.632668",
+  "timestamp": "2026-11-28T23:21:42.206945",
   "source": "SNIIM - Secretaría de Economía México",
   "comparacion": {
-    "norte_vs_sur_pct": 7.6,
-    "norte_vs_jalisco_pct": 7.1,
-    "jalisco_vs_sur_pct": 0.5,
-    "region_mas_cara": "norte",
-    "region_mas_barata": "sur"
+    "norte_vs_sur_pct": -42.5,
+    "norte_vs_jalisco_pct": -44.8,
+    "jalisco_vs_sur_pct": 4.2,
+    "region_mas_cara": "jalisco",
+    "region_mas_barata": "norte"
   }
 }

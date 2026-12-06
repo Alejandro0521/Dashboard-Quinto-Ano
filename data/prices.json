@@ -6,18 +6,12 @@
       "estados": "Chihuahua, Sonora, Nuevo León, Coahuila, Durango",
       "livestock": {
         "bovino": {
-          "precio": 42.04,
+          "precio": 78.5,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
-          "fuente": "SNIIM Real Data",
-          "rastros": [
-            "Chih. : R.M.TIF 366 Corral de San Ignacio",
-            "N.L. : TIF 15 Emp. Treviño",
-            "Dgo. : Planta TIF No. 546",
-            "Son. : Rastro TIF Bovinos Hermosillo",
-            "Coah. : R.M. Torreón"
-          ]
+          "fuente": "Base SNIIM",
+          "rastros": []
         },
         "porcino": {
           "precio": 38.5,
@@ -46,14 +40,12 @@
       "especial": true,
       "livestock": {
         "bovino": {
-          "precio": 42.11,
+          "precio": 75.0,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
-          "fuente": "SNIIM Real Data",
-          "rastros": [
-            "Jal. : R.M. Guadalajara"
-          ]
+          "fuente": "Base SNIIM",
+          "rastros": []
         },
         "porcino": {
           "precio": 37.5,
@@ -81,17 +73,12 @@
       "estados": "Veracruz, Chiapas, Yucatán, Oaxaca",
       "livestock": {
         "bovino": {
-          "precio": 40.69,
+          "precio": 72.0,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
-          "fuente": "SNIIM Real Data",
-          "rastros": [
-            "Yuc. : Aric Planta TIF 170",
-            "Chis. : TIF 78 Frigorífico del Sureste",
-            "Oax. : Rastro Reforma Agraria",
-            "Ver. : Rastro Municipal de Xalapa"
-          ]
+          "fuente": "Base SNIIM",
+          "rastros": []
         },
         "porcino": {
           "precio": 36.0,
@@ -136,13 +123,13 @@
       "nombre": "Alfalfa"
     }
   },
-  "timestamp": "2026-12-06T15:15:20.494302",
+  "timestamp": "2026-12-06T23:55:09.030194",
   "source": "SNIIM - Secretaría de Economía México",
   "comparacion": {
-    "norte_vs_sur_pct": 3.3,
-    "norte_vs_jalisco_pct": -0.2,
-    "jalisco_vs_sur_pct": 3.5,
-    "region_mas_cara": "jalisco",
+    "norte_vs_sur_pct": 9.0,
+    "norte_vs_jalisco_pct": 4.7,
+    "jalisco_vs_sur_pct": 4.2,
+    "region_mas_cara": "norte",
     "region_mas_barata": "sur"
   }
 }

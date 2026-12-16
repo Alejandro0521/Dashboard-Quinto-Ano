@@ -81,7 +81,7 @@
       "estados": "Veracruz, Chiapas, Yucatán, Oaxaca",
       "livestock": {
         "bovino": {
-          "precio": 38.34,
+          "precio": 38.31,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
@@ -89,8 +89,8 @@
           "rastros": [
             "Yuc. : Aric Planta TIF 170",
             "Ver. : Rastro Municipal de Xalapa",
-            "Chis. : TIF 78 Frigorífico del Sureste",
-            "Oax. : Rastro Reforma Agraria"
+            "Oax. : Rastro Reforma Agraria",
+            "Chis. : TIF 78 Frigorífico del Sureste"
           ]
         },
         "porcino": {
@@ -136,12 +136,12 @@
       "nombre": "Alfalfa"
     }
   },
-  "timestamp": "2026-12-16T01:54:20.533776",
+  "timestamp": "2026-12-16T16:41:52.380788",
   "source": "SNIIM - Secretaría de Economía México",
   "comparacion": {
-    "norte_vs_sur_pct": 10.1,
+    "norte_vs_sur_pct": 10.2,
     "norte_vs_jalisco_pct": 8.5,
-    "jalisco_vs_sur_pct": 1.4,
+    "jalisco_vs_sur_pct": 1.5,
     "region_mas_cara": "norte",
     "region_mas_barata": "sur"
   }

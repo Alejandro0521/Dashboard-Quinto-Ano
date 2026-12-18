@@ -6,14 +6,16 @@
       "estados": "Chihuahua, Sonora, Nuevo León, Coahuila, Durango",
       "livestock": {
         "bovino": {
-          "precio": 41.48,
+          "precio": 39.87,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
           "fuente": "SNIIM Real Data",
           "rastros": [
-            "Chih. : R.M.TIF 366 Corral de San Ignacio",
             "N.L. : TIF 15 Emp. Treviño",
+            "Coah. : R.M. Torreón",
+            "Dgo. : Planta TIF No. 546",
+            "Chih. : R.M.TIF 366 Corral de San Ignacio",
             "Son. : Rastro TIF Bovinos Hermosillo"
           ]
         },
@@ -44,7 +46,7 @@
       "especial": true,
       "livestock": {
         "bovino": {
-          "precio": 37.9,
+          "precio": 36.81,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
@@ -79,15 +81,15 @@
       "estados": "Veracruz, Chiapas, Yucatán, Oaxaca",
       "livestock": {
         "bovino": {
-          "precio": 38.41,
+          "precio": 37.14,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
           "fuente": "SNIIM Real Data",
           "rastros": [
-            "Ver. : Rastro Municipal de Xalapa",
             "Yuc. : Aric Planta TIF 170",
             "Chis. : TIF 78 Frigorífico del Sureste",
+            "Ver. : Rastro Municipal de Xalapa",
             "Oax. : Rastro Reforma Agraria"
           ]
         },
@@ -134,12 +136,12 @@
       "nombre": "Alfalfa"
     }
   },
-  "timestamp": "2026-12-17T21:47:10.314168",
+  "timestamp": "2026-12-18T03:57:14.560397",
   "source": "SNIIM - Secretaría de Economía México",
   "comparacion": {
-    "norte_vs_sur_pct": 8.0,
-    "norte_vs_jalisco_pct": 9.4,
-    "jalisco_vs_sur_pct": -1.3,
+    "norte_vs_sur_pct": 7.4,
+    "norte_vs_jalisco_pct": 8.3,
+    "jalisco_vs_sur_pct": -0.9,
     "region_mas_cara": "norte",
     "region_mas_barata": "jalisco"
   }

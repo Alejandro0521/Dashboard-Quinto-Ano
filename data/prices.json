@@ -6,7 +6,7 @@
       "estados": "Chihuahua, Sonora, Nuevo León, Coahuila, Durango",
       "livestock": {
         "bovino": {
-          "precio": 41.73,
+          "precio": 42.47,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
@@ -46,7 +46,7 @@
       "especial": true,
       "livestock": {
         "bovino": {
-          "precio": 39.17,
+          "precio": 39.21,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
@@ -81,7 +81,7 @@
       "estados": "Veracruz, Chiapas, Yucatán, Oaxaca",
       "livestock": {
         "bovino": {
-          "precio": 40.16,
+          "precio": 40.45,
           "unidad": "MXN/kg",
           "tendencia": "neutral",
           "nombre": "Ganado Bovino",
@@ -136,12 +136,12 @@
       "nombre": "Alfalfa"
     }
   },
-  "timestamp": "2026-12-31T13:54:01.372036",
+  "timestamp": "2026-12-31T23:09:39.089850",
   "source": "SNIIM - Secretaría de Economía México",
   "comparacion": {
-    "norte_vs_sur_pct": 3.9,
-    "norte_vs_jalisco_pct": 6.5,
-    "jalisco_vs_sur_pct": -2.5,
+    "norte_vs_sur_pct": 5.0,
+    "norte_vs_jalisco_pct": 8.3,
+    "jalisco_vs_sur_pct": -3.1,
     "region_mas_cara": "norte",
     "region_mas_barata": "jalisco"
   }
